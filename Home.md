@@ -2,13 +2,13 @@
 * <a href="https://github.com/Panda-Lewandowski/Computer-graphics/wiki/Lab-1">Lab 1</a>
 * Lab 2
 * <a href="../blob/master/lab3/README.md">Lab 3</a>
-* <a href="">Lab 4</a>
-* <a href="">Lab 5</a>
-* <a href="">Lab 6</a>
-* <a href="">Lab 7</a>
-* <a href="">Lab 8</a>
-* <a href="">Lab 9</a>
-* <a href="">Lab 10</a>
+* <a href="../blob/master/lab4/README.md">Lab 4</a>
+* <a href="../blob/master/lab5/README.md">Lab 5</a>
+* <a href="../blob/master/lab6/README.md">Lab 6</a>
+* <a href="../blob/master/lab7/README.md">Lab 7</a>
+* <a href="../blob/master/lab8/README.md">Lab 8</a>
+* <a href="../blob/master/lab9/README.md">Lab 9</a>
+* <a href="../blob/master/lab10/README.md">Lab 10</a>
 
 ***
 
