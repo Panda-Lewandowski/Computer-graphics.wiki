@@ -1,6 +1,6 @@
 # Labs
-* <a href="https://github.com/Panda-Lewandowski/Computer-graphics/wiki/Lab-1">Lab 1</a>
-* Lab 2
+* <a href="../blob/master/lab1/README.md">Lab 1</a>
+* <a href="../blob/master/lab2/README.md">Lab 2</a>
 * <a href="../blob/master/lab3/README.md">Lab 3</a>
 * <a href="../blob/master/lab4/README.md">Lab 4</a>
 * <a href="../blob/master/lab5/README.md">Lab 5</a>
